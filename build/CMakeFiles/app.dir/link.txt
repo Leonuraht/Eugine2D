@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/app.dir/link.d CMakeFiles/app.dir/src/common.cpp.o CMakeFiles/app.dir/src/initer.cpp.o CMakeFiles/app.dir/src/main.cpp.o CMakeFiles/app.dir/src/texture.cpp.o -o app  /usr/lib/libSDL3.so.0.4.18

@@ -1,0 +1,19 @@
+#include "common.hpp"
+
+void log_error(const char *text, int category) {
+
+  /*
+  SDL_LOG_CATEGORY_APPLICATION,
+  SDL_LOG_CATEGORY_ERROR,
+  SDL_LOG_CATEGORY_ASSERT,
+  SDL_LOG_CATEGORY_SYSTEM,
+  SDL_LOG_CATEGORY_AUDIO,
+  SDL_LOG_CATEGORY_VIDEO,
+  SDL_LOG_CATEGORY_RENDER,
+  SDL_LOG_CATEGORY_INPUT,
+  SDL_LOG_CATEGORY_TEST,
+  SDL_LOG_CATEGORY_GPU,
+  */
+
+  SDL_LogError(category, "%s : %s", text, SDL_GetError());
+}

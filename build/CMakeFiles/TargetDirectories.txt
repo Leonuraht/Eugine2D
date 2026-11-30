@@ -1,0 +1,3 @@
+/home/nura/crumpy/sdl_b/build/CMakeFiles/app.dir
+/home/nura/crumpy/sdl_b/build/CMakeFiles/edit_cache.dir
+/home/nura/crumpy/sdl_b/build/CMakeFiles/rebuild_cache.dir

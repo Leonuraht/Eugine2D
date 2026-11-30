@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/home/nura/crumpy/sdl_b/build",
+  "command": "/usr/bin/c++  -I/home/nura/crumpy/sdl_b/include -std=c++26 -o CMakeFiles/app.dir/src/common.cpp.o -c /home/nura/crumpy/sdl_b/src/common.cpp",
+  "file": "/home/nura/crumpy/sdl_b/src/common.cpp",
+  "output": "CMakeFiles/app.dir/src/common.cpp.o"
+},
+{
+  "directory": "/home/nura/crumpy/sdl_b/build",
+  "command": "/usr/bin/c++  -I/home/nura/crumpy/sdl_b/include -std=c++26 -o CMakeFiles/app.dir/src/initer.cpp.o -c /home/nura/crumpy/sdl_b/src/initer.cpp",
+  "file": "/home/nura/crumpy/sdl_b/src/initer.cpp",
+  "output": "CMakeFiles/app.dir/src/initer.cpp.o"
+},
+{
+  "directory": "/home/nura/crumpy/sdl_b/build",
+  "command": "/usr/bin/c++  -I/home/nura/crumpy/sdl_b/include -std=c++26 -o CMakeFiles/app.dir/src/main.cpp.o -c /home/nura/crumpy/sdl_b/src/main.cpp",
+  "file": "/home/nura/crumpy/sdl_b/src/main.cpp",
+  "output": "CMakeFiles/app.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/nura/crumpy/sdl_b/build",
+  "command": "/usr/bin/c++  -I/home/nura/crumpy/sdl_b/include -std=c++26 -o CMakeFiles/app.dir/src/texture.cpp.o -c /home/nura/crumpy/sdl_b/src/texture.cpp",
+  "file": "/home/nura/crumpy/sdl_b/src/texture.cpp",
+  "output": "CMakeFiles/app.dir/src/texture.cpp.o"
+}
+]
